@@ -17,7 +17,7 @@ npm install
 
 ## 5. 运行如下命令，从新编译一下electron所需要的sqlite3包。
 ```
-npm rebuild
+npm run rebuild
 ```
 ## 6. 运行如下命令，启动gwallet-gui。
 ```
