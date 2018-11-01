@@ -8,6 +8,7 @@ npm --vs2015 install --global windows-build-tools
 ```
 git clone https://github.com/SHDMT/gwallet-gui.git
 cd gwallet-gui
+git checkout release-0.1
 ```
 
 ## 4. 运行如下命令安装gwallet-gui的包依赖
