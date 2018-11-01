@@ -5,7 +5,8 @@
 ```
 npm --vs2015 install --global windows-build-tools
 ```
-## 3. 新开一个命令提示符窗口,下载gwallet-gui源码:
+## 3. **新开**一个命令提示符窗口,下载gwallet-gui源码:
+注：一定要重新打开一个cmd，否则上步安装的python不能生效
 ```
 git clone https://github.com/SHDMT/gwallet-GUI.git
 cd gwallet-GUI
